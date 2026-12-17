@@ -101,11 +101,28 @@ db.users.updateOne(
 ```
 Sign out and sign in again to receive a token for the administrator account. Do not expose an admin-creation endpoint in a public deployment.
 
-## Screenshots / demo
-Add genuine screenshots of your running application to a `docs/screenshots/` folder and embed them here, for example:
-```markdown
-![ResolveIt dashboard](docs/screenshots/dashboard.png)
-```
+## Screenshots / Demo
+
+### 1. User Registration
+![ResolveIt Registration](docs/screenshots/register.png)
+
+### 2. User Login
+![ResolveIt Login](docs/screenshots/signin.png)
+
+### 3. Dashboard
+![ResolveIt Dashboard](docs/screenshots/dashboard.png)
+
+### 4. Complaint Management
+![ResolveIt Complaint Management](docs/screenshots/compaint.png)
+
+### 5. Complaint Progress
+![ResolveIt Complaint Progress](docs/screenshots/progress.png)
+
+### 6. Database Integration
+![ResolveIt Database](docs/screenshots/db.png)
+
+### Demo Video
+A demonstration video will be added when available.
 If you record a demo, add the public demo URL here. Do not add placeholder or fabricated screenshots/URLs.
 
 ## Code0 usage documentation (complete this from your real session)
