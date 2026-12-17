@@ -492,4 +492,5 @@ The project was developed as part of the Software Developer Intern technical ass
 
 **Submitted by:** Hema Dharshini
 
-**GitHub Repository:** YOUR_PUBLIC_GITHUB_REPOSITORY_URL
+**GitHub Repository:** https://github.com/hemadharshini1/ResolveIt
+
