@@ -121,42 +121,104 @@ Sign out and sign in again to receive a token for the administrator account. Do 
 ### 6. Database Integration
 ![ResolveIt Database](docs/screenshots/db.png)
 
-### Demo Video
-A demonstration video will be added when available.
-If you record a demo, add the public demo URL here. Do not add placeholder or fabricated screenshots/URLs.
 
-## Code0 usage documentation (complete this from your real session)
-The assessment requires use of the Code0 VS Code extension and documentation of 3–5 development activities. Use Code0 while working on this project, then replace the prompts below with the exact activity you performed. Do not claim an activity you did not perform.
+RESOLVEIT MERN
+CODE0 DEVELOPMENT ACTIVITIES REPORT
+Submitted by: Hema Dharshini
+Project: ResolveIt – Complaint Management System
+Technology: MongoDB, Express.js, React.js, Node.js
+Development Assistant: Code0 VS Code Extension
+1. Introduction
+During the development and evaluation of the ResolveIt MERN application, I used the Code0 VS Code extension to understand the existing codebase, analyze application architecture, inspect frontend and backend functionality, review database integration and identify potential issues.
+Code0 assisted me in analyzing the existing implementation. I independently inspected the relevant source files and reviewed the findings against the actual project structure.
+2. Development Activities
+Activity 1: Project Architecture Analysis
+ 
+Objective: Understand the overall structure of the ResolveIt application.
+How Code0 helped:
+•	Analyzed the project directory structure.
+•	Identified the React frontend and Express backend.
+•	Explained the application request flow.
+•	Identified the major dependencies and application entry points.
+Independent verification:
+•	Opened the project in VS Code.
+•	Inspected the client, server and root directories.
+•	Reviewed the root package.json and README.md.
+Outcome:
+Successfully understood the overall MERN architecture and how the frontend communicates with the backend.
+Activity 2: Frontend Analysis
+ 
+Objective: Understand the existing React frontend and user interface.
+How Code0 helped:
+•	Analyzed the main React application.
+•	Identified authentication, dashboard and complaint-management screens.
+•	Explained form handling, state management and API communication.
+•	Identified frontend limitations and possible improvements.
+Independent verification:
+•	Inspected client/src/App.jsx.
+•	Reviewed the frontend API configuration.
+•	Checked the implemented screens and CSS structure.
+Outcome:
+Identified the existing frontend features, user workflows and areas requiring improvement.
 
-### Activity 1 – Project structure
-- Prompt / task given to Code0: [Paste the actual prompt used]
-- How Code0 helped: [Describe the generated suggestion or explanation]
-- Independent verification: [Explain how you checked the files, imports and app startup]
-- Final outcome: [Record what worked and any changes you made]
+Activity 3: Backend API Analysis
+ 
+Objective: Understand the Express.js backend and REST API implementation.
+How Code0 helped:
+•	Analyzed API routes and controllers.
+•	Explained authentication and authorization middleware.
+•	Reviewed complaint CRUD operations.
+•	Identified request validation and centralized error handling.
+Independent verification:
+•	Inspected backend route and controller files.
+•	Reviewed authentication middleware.
+•	Checked the API endpoint definitions and validation rules.
+Outcome:
+Successfully understood the backend API architecture and complaint-management operations.
+Activity 4: MongoDB Integration and Security Review
+ 
+Objective: Examine database models, authentication and security mechanisms.
+How Code0 helped:
+•	Analyzed User and Complaint Mongoose models.
+•	Explained the relationship between users and complaints.
+•	Reviewed password hashing and JWT authentication.
+•	Identified potential security improvements.
+Independent verification:
+•	Inspected Mongoose schemas.
+•	Reviewed bcrypt password hashing.
+•	Checked JWT authentication middleware and ownership validation.
+Outcome:
+Understood how application data is stored and protected and identified areas for additional security improvements.
+Activity 5: Debugging and Assessment Gap Identification
+ 
+Objective: Identify incomplete functionality and potential issues before submission.
+How Code0 helped:
+•	Reviewed frontend and backend integration.
+•	Identified missing pagination and server-side search.
+•	Highlighted missing automated tests and email notifications.
+•	Identified authentication-handling and dashboard-statistics gaps.
+Independent verification:
+•	Compared the analysis with the actual source code.
+•	Reviewed the existing API and frontend implementation.
+•	Identified which features were implemented, partially implemented or missing.
+Outcome:
+Prepared a prioritized list of improvements and identified the assessment deliverables requiring attention.
+3. Independent Verification
+Code0 was used as an AI-assisted development and analysis tool. I independently verified the generated findings by inspecting source files, reviewing application architecture, checking API implementations and examining database models.
+I did not blindly accept generated suggestions. The project was kept unchanged during this read-only analysis.
+4. Overall Learning and Conclusion
+Using Code0 helped me understand the ResolveIt application more efficiently and systematically.
+Through these activities, I gained practical experience in:
+•	Understanding an existing MERN codebase.
+•	Analyzing React frontend architecture.
+•	Understanding Express REST APIs.
+•	Reviewing MongoDB schemas and database relationships.
+•	Identifying security and integration issues.
+•	Using AI-assisted tools for software development analysis.
+The analysis provided a clear understanding of the existing application and the improvements required before final submission.
+Submitted by: Hema Dharshini
+Project: ResolveIt MERN Application
 
-### Activity 2 – Backend API and database
-- Prompt / task given to Code0: [Paste the actual prompt used]
-- How Code0 helped: [Describe the actual help]
-- Independent verification: [Test the API and confirm the document was stored in MongoDB]
-- Final outcome: [Record the result]
-
-### Activity 3 – Authentication and validation
-- Prompt / task given to Code0: [Paste the actual prompt used]
-- How Code0 helped: [Describe the actual help]
-- Independent verification: [Test valid login, invalid login and validation errors]
-- Final outcome: [Record the result]
-
-### Activity 4 – Frontend integration
-- Prompt / task given to Code0: [Paste the actual prompt used]
-- How Code0 helped: [Describe the actual help]
-- Independent verification: [Test create, list, edit and delete from the browser]
-- Final outcome: [Record the result]
-
-### Activity 5 – Debugging and responsive UI (optional)
-- Prompt / task given to Code0: [Paste the actual prompt used]
-- How Code0 helped: [Describe the actual help]
-- Independent verification: [Reproduce the issue, apply a fix and retest desktop/mobile widths]
-- Final outcome: [Record the result]
 
 ## Known limitations
 - This assessment version does not include email notifications, file attachments, pagination or automated test suites.
